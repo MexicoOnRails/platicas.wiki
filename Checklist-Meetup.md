@@ -1,8 +1,9 @@
 ## Dos Semanas Antes
 - [ ] Confirmar speakers
+- [ ] Postear meetup en meetup.com
 
 ## Una semana antes
-- [ ] Postear meetup
+- [ ] Anunciar meetup en meetup.com
 - [ ] Confirmar ubicación del meetup
 - [ ] Confirmar bebidas y pizza
 - [ ] Confirmar livestream
