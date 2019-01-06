@@ -10,3 +10,6 @@
 
 ## Un día antes
 - [ ] Actualizar presentación intro
+
+## Durante el meetup
+- [ ] Twittear quotes y fotos de los presentadores
